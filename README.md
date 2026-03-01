@@ -63,7 +63,6 @@ Flujo de envío:
 
 Configuración principal:
 
-- Puerto: 587
 - SSL habilitado
 - Autenticación mediante NetworkCredential
 
